@@ -1,0 +1,63 @@
+{
+  "examples": [
+    {
+      "status": "review_candidates",
+      "findings": [
+        {
+          "aspect": "performance",
+          "tier": "priority_review",
+          "rule_match": true,
+          "uncalibrated_score": 0.9994,
+          "verbatim_excerpt": "최적화가 너무 안 돼서 프레임이 계속 떨어진다",
+          "source_check": "exact_substring_only",
+          "requires_semantic_review": true
+        }
+      ],
+      "warning": "Priority and verbatim match are not semantic truth. No-candidate is not proof of absence. Scores are not calibrated probabilities."
+    },
+    {
+      "status": "review_candidates",
+      "findings": [
+        {
+          "aspect": "performance",
+          "tier": "priority_review",
+          "rule_match": false,
+          "uncalibrated_score": 0.9989,
+          "verbatim_excerpt": "최적화가 잘 되고 프레임도 안정적이라 좋다",
+          "source_check": "exact_substring_only",
+          "requires_semantic_review": true
+        }
+      ],
+      "warning": "Priority and verbatim match are not semantic truth. No-candidate is not proof of absence. Scores are not calibrated probabilities."
+    },
+    {
+      "status": "review_candidates",
+      "findings": [
+        {
+          "aspect": "network",
+          "tier": "priority_review",
+          "rule_match": true,
+          "uncalibrated_score": 0.9704,
+          "verbatim_excerpt": "재밌는데 매칭이 너무 오래 걸려요",
+          "source_check": "exact_substring_only",
+          "requires_semantic_review": true
+        },
+        {
+          "aspect": "content_ux",
+          "tier": "additional_review",
+          "rule_match": false,
+          "uncalibrated_score": 0.5785,
+          "verbatim_excerpt": "재밌는데 매칭이 너무 오래 걸려요",
+          "source_check": "exact_substring_only",
+          "requires_semantic_review": true
+        }
+      ],
+      "warning": "Priority and verbatim match are not semantic truth. No-candidate is not proof of absence. Scores are not calibrated probabilities."
+    },
+    {
+      "status": "no_candidate_not_proven_absent",
+      "findings": [],
+      "warning": "Priority and verbatim match are not semantic truth. No-candidate is not proof of absence. Scores are not calibrated probabilities."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "aggregate_conditions": 12,
+  "strata_per_condition": 3,
+  "aspect_labels": 6,
+  "source_hashes_unchanged": 3,
+  "exact_reload_models": 2,
+  "gold_label_hash_verified": true,
+  "gemma_exact_copy_reconciled": true,
+  "limit": "Aggregate arithmetic and provenance, not re-inference nor independent human annotation."
+}

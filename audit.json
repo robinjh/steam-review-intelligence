@@ -1,0 +1,70 @@
+{
+  "source_before": {
+    "data/expanded.jsonl": "243f43e4100509ee30a53d8f33937d49b91396e3f1b2cfbc746523d67e99af23",
+    "data/external.jsonl": "41dd41edacee8e6d8a8add2a551a9ae16659ebdb389cda16e4264933041863f8",
+    "holdout/data/new.jsonl": "d6581d751dd40b7bf69d11d013f7b71c7e8abdd391139db1ee37f8311732f4f2"
+  },
+  "cohorts": [
+    [
+      37429,
+      40
+    ],
+    [
+      28242,
+      40
+    ],
+    [
+      9532,
+      20
+    ]
+  ],
+  "sample_n": 76,
+  "sample_hash": "0afc2b324ad6a71d81b97c9e7cd34d08f356b58498a5331e85b90c4fb6126fdb",
+  "label_hash": "33610a58f45dcfb628a67a9bb5d438ef8200136d58139c42658fcd6a69e044b0",
+  "train_n": 1700,
+  "dev_n": 500,
+  "train_weak_pool": [
+    19748,
+    1046
+  ],
+  "dev_weak_pool": [
+    16113,
+    845
+  ],
+  "weak_train_support": [
+    117,
+    329,
+    47,
+    34,
+    47,
+    310
+  ],
+  "weak_dev_support": [
+    41,
+    74,
+    11,
+    8,
+    23,
+    104
+  ],
+  "test_gold_support": [
+    9,
+    8,
+    4,
+    10,
+    6,
+    30
+  ],
+  "test_strata": {
+    "enriched": 36,
+    "random": 40
+  },
+  "test_gold_other": 8,
+  "non_overlap": true,
+  "annotator": "single GPT blinded to model predictions, game IDs, tags and recommendation metadata",
+  "source_after": {
+    "data/expanded.jsonl": "243f43e4100509ee30a53d8f33937d49b91396e3f1b2cfbc746523d67e99af23",
+    "data/external.jsonl": "41dd41edacee8e6d8a8add2a551a9ae16659ebdb389cda16e4264933041863f8",
+    "holdout/data/new.jsonl": "d6581d751dd40b7bf69d11d013f7b71c7e8abdd391139db1ee37f8311732f4f2"
+  }
+}

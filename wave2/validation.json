@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "aggregate_conditions": 18,
+  "original_sources_unchanged": 3,
+  "adapter_unchanged": true,
+  "test_n": 78,
+  "gold_support": [
+    2,
+    6,
+    3,
+    12,
+    2,
+    24
+  ],
+  "evidence_audit": {
+    "all": {
+      "n": 16,
+      "supports": 11,
+      "does_not_support": 3,
+      "ambiguous": 2
+    },
+    "rule": {
+      "n": 6,
+      "supports": 4,
+      "does_not_support": 0,
+      "ambiguous": 2
+    },
+    "fusion": {
+      "n": 13,
+      "supports": 9,
+      "does_not_support": 3,
+      "ambiguous": 1
+    }
+  },
+  "evidence_limit": "Same GPT annotator, blinded to method; selected candidate spans, not human truth or independent annotator; method subsets overlap. Verbatim is separate from semantic support.",
+  "human_pilot": "Prepared private blank 12-row worksheet. No human judgments performed."
+}

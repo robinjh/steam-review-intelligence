@@ -1,0 +1,766 @@
+{
+  "fixed": {
+    "all": {
+      "n": 76,
+      "support": [
+        9,
+        8,
+        4,
+        10,
+        6,
+        30
+      ],
+      "predicted": [
+        11,
+        12,
+        1,
+        1,
+        8,
+        44
+      ],
+      "tp": [
+        7,
+        8,
+        1,
+        0,
+        2,
+        24
+      ],
+      "fp": [
+        4,
+        4,
+        0,
+        1,
+        6,
+        20
+      ],
+      "fn": [
+        2,
+        0,
+        3,
+        10,
+        4,
+        6
+      ],
+      "f1": [
+        0.7,
+        0.8,
+        0.4,
+        0.0,
+        0.2857142857142857,
+        0.6486486486486487
+      ],
+      "macro_supported_f1": 0.4723938223938224,
+      "micro_f1": 0.5833333333333334,
+      "exact": 0.4605263157894737,
+      "any_precision": 0.8095238095238095,
+      "any_recall": 0.9272727272727272,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 27,
+        "up_without_aspect": 16,
+        "down_with_aspect": 28,
+        "down_without_aspect": 5
+      },
+      "up_actionable_recall": 0.9629629629629629,
+      "down_without_aspect_false_positives": 2,
+      "other_only": 8
+    },
+    "random": {
+      "n": 40,
+      "support": [
+        1,
+        1,
+        1,
+        4,
+        3,
+        15
+      ],
+      "predicted": [
+        4,
+        4,
+        0,
+        1,
+        4,
+        24
+      ],
+      "tp": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        11
+      ],
+      "fp": [
+        3,
+        3,
+        0,
+        1,
+        2,
+        13
+      ],
+      "fn": [
+        0,
+        0,
+        1,
+        4,
+        1,
+        4
+      ],
+      "f1": [
+        0.4,
+        0.4,
+        0.0,
+        0.0,
+        0.5714285714285714,
+        0.5641025641025641
+      ],
+      "macro_supported_f1": 0.3225885225885226,
+      "micro_f1": 0.4838709677419355,
+      "exact": 0.475,
+      "any_precision": 0.7142857142857143,
+      "any_recall": 0.8695652173913043,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 7,
+        "up_without_aspect": 13,
+        "down_with_aspect": 16,
+        "down_without_aspect": 4
+      },
+      "up_actionable_recall": 1.0,
+      "down_without_aspect_false_positives": 1,
+      "other_only": 7
+    },
+    "enriched": {
+      "n": 36,
+      "support": [
+        8,
+        7,
+        3,
+        6,
+        3,
+        15
+      ],
+      "predicted": [
+        7,
+        8,
+        1,
+        0,
+        4,
+        20
+      ],
+      "tp": [
+        6,
+        7,
+        1,
+        0,
+        0,
+        13
+      ],
+      "fp": [
+        1,
+        1,
+        0,
+        0,
+        4,
+        7
+      ],
+      "fn": [
+        2,
+        0,
+        2,
+        6,
+        3,
+        2
+      ],
+      "f1": [
+        0.8,
+        0.9333333333333333,
+        0.5,
+        0.0,
+        0.0,
+        0.7428571428571429
+      ],
+      "macro_supported_f1": 0.49603174603174605,
+      "micro_f1": 0.6585365853658537,
+      "exact": 0.4444444444444444,
+      "any_precision": 0.8857142857142857,
+      "any_recall": 0.96875,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 20,
+        "up_without_aspect": 3,
+        "down_with_aspect": 12,
+        "down_without_aspect": 1
+      },
+      "up_actionable_recall": 0.95,
+      "down_without_aspect_false_positives": 1,
+      "other_only": 1
+    }
+  },
+  "weak_dev_calibrated": {
+    "all": {
+      "n": 76,
+      "support": [
+        9,
+        8,
+        4,
+        10,
+        6,
+        30
+      ],
+      "predicted": [
+        7,
+        10,
+        1,
+        1,
+        6,
+        31
+      ],
+      "tp": [
+        6,
+        8,
+        1,
+        0,
+        2,
+        19
+      ],
+      "fp": [
+        1,
+        2,
+        0,
+        1,
+        4,
+        12
+      ],
+      "fn": [
+        3,
+        0,
+        3,
+        10,
+        4,
+        11
+      ],
+      "f1": [
+        0.75,
+        0.8888888888888888,
+        0.4,
+        0.0,
+        0.3333333333333333,
+        0.6229508196721312
+      ],
+      "macro_supported_f1": 0.4991955069823922,
+      "micro_f1": 0.5853658536585366,
+      "exact": 0.5131578947368421,
+      "any_precision": 0.86,
+      "any_recall": 0.7818181818181819,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 27,
+        "up_without_aspect": 16,
+        "down_with_aspect": 28,
+        "down_without_aspect": 5
+      },
+      "up_actionable_recall": 0.8518518518518519,
+      "down_without_aspect_false_positives": 0,
+      "other_only": 8
+    },
+    "random": {
+      "n": 40,
+      "support": [
+        1,
+        1,
+        1,
+        4,
+        3,
+        15
+      ],
+      "predicted": [
+        1,
+        2,
+        0,
+        1,
+        3,
+        14
+      ],
+      "tp": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        7
+      ],
+      "fp": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        7
+      ],
+      "fn": [
+        0,
+        0,
+        1,
+        4,
+        1,
+        8
+      ],
+      "f1": [
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        0.4827586206896552
+      ],
+      "macro_supported_f1": 0.4693486590038314,
+      "micro_f1": 0.4782608695652174,
+      "exact": 0.575,
+      "any_precision": 0.7894736842105263,
+      "any_recall": 0.6521739130434783,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 7,
+        "up_without_aspect": 13,
+        "down_with_aspect": 16,
+        "down_without_aspect": 4
+      },
+      "up_actionable_recall": 0.8571428571428571,
+      "down_without_aspect_false_positives": 0,
+      "other_only": 7
+    },
+    "enriched": {
+      "n": 36,
+      "support": [
+        8,
+        7,
+        3,
+        6,
+        3,
+        15
+      ],
+      "predicted": [
+        6,
+        8,
+        1,
+        0,
+        3,
+        17
+      ],
+      "tp": [
+        5,
+        7,
+        1,
+        0,
+        0,
+        12
+      ],
+      "fp": [
+        1,
+        1,
+        0,
+        0,
+        3,
+        5
+      ],
+      "fn": [
+        3,
+        0,
+        2,
+        6,
+        3,
+        3
+      ],
+      "f1": [
+        0.7142857142857143,
+        0.9333333333333333,
+        0.5,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "macro_supported_f1": 0.48293650793650794,
+      "micro_f1": 0.6493506493506493,
+      "exact": 0.4444444444444444,
+      "any_precision": 0.9032258064516129,
+      "any_recall": 0.875,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 20,
+        "up_without_aspect": 3,
+        "down_with_aspect": 12,
+        "down_without_aspect": 1
+      },
+      "up_actionable_recall": 0.85,
+      "down_without_aspect_false_positives": 0,
+      "other_only": 1
+    },
+    "thresholds": [
+      0.8,
+      0.7,
+      0.8,
+      0.7,
+      0.8,
+      0.8
+    ]
+  },
+  "guarded": {
+    "all": {
+      "n": 76,
+      "support": [
+        9,
+        8,
+        4,
+        10,
+        6,
+        30
+      ],
+      "predicted": [
+        10,
+        11,
+        1,
+        1,
+        8,
+        40
+      ],
+      "tp": [
+        7,
+        8,
+        1,
+        0,
+        2,
+        22
+      ],
+      "fp": [
+        3,
+        3,
+        0,
+        1,
+        6,
+        18
+      ],
+      "fn": [
+        2,
+        0,
+        3,
+        10,
+        4,
+        8
+      ],
+      "f1": [
+        0.7368421052631579,
+        0.8421052631578947,
+        0.4,
+        0.0,
+        0.2857142857142857,
+        0.6285714285714286
+      ],
+      "macro_supported_f1": 0.48220551378446114,
+      "micro_f1": 0.5797101449275363,
+      "exact": 0.4868421052631579,
+      "any_precision": 0.8333333333333334,
+      "any_recall": 0.9090909090909091,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 27,
+        "up_without_aspect": 16,
+        "down_with_aspect": 28,
+        "down_without_aspect": 5
+      },
+      "up_actionable_recall": 0.9629629629629629,
+      "down_without_aspect_false_positives": 2,
+      "other_only": 8
+    },
+    "random": {
+      "n": 40,
+      "support": [
+        1,
+        1,
+        1,
+        4,
+        3,
+        15
+      ],
+      "predicted": [
+        3,
+        3,
+        0,
+        1,
+        4,
+        21
+      ],
+      "tp": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        10
+      ],
+      "fp": [
+        2,
+        2,
+        0,
+        1,
+        2,
+        11
+      ],
+      "fn": [
+        0,
+        0,
+        1,
+        4,
+        1,
+        5
+      ],
+      "f1": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.5714285714285714,
+        0.5555555555555556
+      ],
+      "macro_supported_f1": 0.3544973544973545,
+      "micro_f1": 0.49122807017543857,
+      "exact": 0.525,
+      "any_precision": 0.7692307692307693,
+      "any_recall": 0.8695652173913043,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 7,
+        "up_without_aspect": 13,
+        "down_with_aspect": 16,
+        "down_without_aspect": 4
+      },
+      "up_actionable_recall": 1.0,
+      "down_without_aspect_false_positives": 1,
+      "other_only": 7
+    },
+    "enriched": {
+      "n": 36,
+      "support": [
+        8,
+        7,
+        3,
+        6,
+        3,
+        15
+      ],
+      "predicted": [
+        7,
+        8,
+        1,
+        0,
+        4,
+        19
+      ],
+      "tp": [
+        6,
+        7,
+        1,
+        0,
+        0,
+        12
+      ],
+      "fp": [
+        1,
+        1,
+        0,
+        0,
+        4,
+        7
+      ],
+      "fn": [
+        2,
+        0,
+        2,
+        6,
+        3,
+        3
+      ],
+      "f1": [
+        0.8,
+        0.9333333333333333,
+        0.5,
+        0.0,
+        0.0,
+        0.7058823529411765
+      ],
+      "macro_supported_f1": 0.48986928104575167,
+      "micro_f1": 0.6419753086419753,
+      "exact": 0.4444444444444444,
+      "any_precision": 0.8823529411764706,
+      "any_recall": 0.9375,
+      "recommendation_vs_actionable_gold": {
+        "up_with_aspect": 20,
+        "up_without_aspect": 3,
+        "down_with_aspect": 12,
+        "down_without_aspect": 1
+      },
+      "up_actionable_recall": 0.95,
+      "down_without_aspect_false_positives": 1,
+      "other_only": 1
+    },
+    "evidence": {
+      "exact_spans": 77,
+      "retained": 71,
+      "deferred_aspects": 6,
+      "deferred_reviews": 3,
+      "no_aspect_predicted": 13,
+      "note": "Exact substring and local confidence, NOT semantic proof. Deferred differs from predicted no aspect."
+    }
+  },
+  "weak_dev_fixed": {
+    "n": 500,
+    "support": [
+      41,
+      74,
+      11,
+      8,
+      23,
+      104
+    ],
+    "predicted": [
+      51,
+      97,
+      15,
+      18,
+      33,
+      273
+    ],
+    "tp": [
+      32,
+      67,
+      8,
+      7,
+      20,
+      95
+    ],
+    "fp": [
+      19,
+      30,
+      7,
+      11,
+      13,
+      178
+    ],
+    "fn": [
+      9,
+      7,
+      3,
+      1,
+      3,
+      9
+    ],
+    "f1": [
+      0.6956521739130435,
+      0.783625730994152,
+      0.6153846153846154,
+      0.5384615384615384,
+      0.7142857142857143,
+      0.5039787798408488
+    ],
+    "macro_supported_f1": 0.641898092146652,
+    "micro_f1": 0.6122994652406417,
+    "exact": 0.502,
+    "any_precision": 0.6146095717884131,
+    "any_recall": 0.976
+  },
+  "n_train": 1700,
+  "trainable": 890118,
+  "base_parameters": 494032768,
+  "base_hash_before": "2834cf027fa2803d6c0a52f093ff1ac8e13fad253039b98dad415849e2454a8c",
+  "base_hash_after": "2834cf027fa2803d6c0a52f093ff1ac8e13fad253039b98dad415849e2454a8c",
+  "lora_modules": 72,
+  "time_train_s": 33.97028760000103,
+  "time_test_s": 0.15645420000510057,
+  "peak_allocated_mib": 2895.6416015625,
+  "steps": 426,
+  "loss_first25": 2.041452317237854,
+  "loss_last25": 0.4730815067887306,
+  "board_samples": [
+    [
+      3932.0,
+      51.0,
+      46.13
+    ],
+    [
+      3945.0,
+      41.0,
+      45.62
+    ],
+    [
+      3945.0,
+      56.0,
+      46.69
+    ],
+    [
+      3946.0,
+      48.0,
+      45.99
+    ],
+    [
+      3946.0,
+      56.0,
+      46.69
+    ],
+    [
+      4317.0,
+      55.0,
+      46.19
+    ],
+    [
+      4318.0,
+      49.0,
+      46.78
+    ],
+    [
+      4318.0,
+      47.0,
+      45.4
+    ],
+    [
+      4320.0,
+      60.0,
+      46.8
+    ],
+    [
+      4320.0,
+      52.0,
+      45.71
+    ],
+    [
+      4317.0,
+      48.0,
+      46.58
+    ],
+    [
+      4317.0,
+      52.0,
+      46.55
+    ],
+    [
+      4345.0,
+      55.0,
+      46.78
+    ],
+    [
+      4334.0,
+      45.0,
+      45.82
+    ],
+    [
+      4334.0,
+      57.0,
+      46.75
+    ],
+    [
+      4332.0,
+      67.0,
+      47.7
+    ],
+    [
+      4332.0,
+      62.0,
+      47.23
+    ]
+  ],
+  "local_adapter_bytes": 3575032,
+  "reload_exact": true
+}
